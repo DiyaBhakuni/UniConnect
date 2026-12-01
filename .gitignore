@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Maven build output
+target/
+
+# H2 database files (runtime data, not source)
+*.mv.db
+*.trace.db
+data/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment
+.env
+.env.local

@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFlow | Smart Campus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="auth-layout" id="authLayout">
+    <section class="form-panel">
+      <div class="form-content">
+
+        <a class="brand" href="#">
+          <span class="brand-logo">C</span>
+          <span>
+            <strong>Campus<span>Flow</span></strong>
+            <small>SMART CAMPUS MANAGEMENT</small>
+          </span>
+        </a>
+
+        <div class="intro">
+          <p class="eyebrow">WELCOME TO CAMPUSFLOW</p>
+          <h1 id="pageTitle">Welcome back!</h1>
+          <p id="pageDescription">Sign in using your Student ID and password.</p>
+        </div>
+
+        <div class="tabs">
+          <button type="button" class="tab active" id="loginTab">Login</button>
+          <button type="button" class="tab" id="signupTab">Sign up</button>
+        </div>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+
+        <!-- LOGIN FORM -->
+        <form id="loginForm">
+          <div class="field">
+            <label for="loginStudentId">Student ID</label>
+            <input id="loginStudentId" type="text"
+              placeholder="Enter your student ID" autocomplete="username" required>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="loginPassword">Password</label>
+              <span class="hint">At least 6 characters</span>
+            </div>
+            <div class="password-field">
+              <input id="loginPassword" type="password"
+                placeholder="Enter your password" autocomplete="current-password"
+                minlength="6" required>
+              <button type="button" class="show-password"
+                data-target="loginPassword">Show</button>
+            </div>
+          </div>
+
+          <div class="options">
+            <label class="remember">
+              <input type="checkbox" id="rememberMe"> Remember me
+            </label>
+            <button type="button" class="link-button" id="forgotPassword">
+              Forgot password?
+            </button>
+          </div>
+
+          <button type="submit" class="primary-button" id="loginSubmit">
+            Login <span>→</span>
+          </button>
+
+          <p class="switch-copy">
+            New to CampusFlow?
+            <button type="button" class="switch-link" id="createAccountLink">
+              Create an account
+            </button>
+          </p>
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form id="signupForm" class="hidden">
+          <div class="field">
+            <label for="signupName">Full name</label>
+            <input id="signupName" type="text" placeholder="Enter your full name"
+              autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="signupEmail">Email address</label>
+            <input id="signupEmail" type="email" placeholder="you@example.com"
+              autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="signupStudentId">Student ID</label>
+            <input id="signupStudentId" type="text"
+              placeholder="Enter your student ID" autocomplete="username" required>
+          </div>
+
+          <div class="field">
+            <label for="signupPassword">Create password</label>
+            <div class="password-field">
+              <input id="signupPassword" type="password"
+                placeholder="At least 6 characters" autocomplete="new-password"
+                minlength="6" required>
+              <button type="button" class="show-password"
+                data-target="signupPassword">Show</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="signupConfirmPassword">Confirm password</label>
+            <div class="password-field">
+              <input id="signupConfirmPassword" type="password"
+                placeholder="Re-enter your password" autocomplete="new-password"
+                minlength="6" required>
+              <button type="button" class="show-password"
+                data-target="signupConfirmPassword">Show</button>
+            </div>
+          </div>
+
+          <button type="submit" class="primary-button" id="signupSubmit">
+            Create account <span>→</span>
+          </button>
+
+          <p class="switch-copy">
+            Already have an account?
+            <button type="button" class="switch-link" id="signInLink">Sign in</button>
+          </p>
+        </form>
+
+        <p class="form-footer">One Campus. One Connected Experience.</p>
+      </div>
+    </section>
+
+    <!-- RIGHT VISUAL PANEL -->
+    <aside class="visual-panel">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+
+      <div class="visual-content">
+        <p class="visual-label">YOUR CAMPUS, CONNECTED</p>
+        <h2>Everything on campus.<br><span>One smart space.</span></h2>
+
+        <p class="visual-description">
+          Simplify faculty schedules, classroom planning and
+          campus bus timings in one organised place.
+        </p>
+
+        <div class="feature feature-one">
+          <span class="feature-icon purple">▦</span>
+          <span><strong>Faculty schedule</strong><small>Timetable overview</small></span>
+        </div>
+
+        <div class="feature feature-two">
+          <span class="feature-icon pink">⌁</span>
+          <span><strong>Bus routes</strong><small>Route &amp; stop timings</small></span>
+        </div>
+
+        <div class="campus-scene" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="building">
+            <div class="roof"></div>
+            <div class="sign">C A M P U S</div>
+            <div class="window window-left"></div>
+            <div class="window window-right"></div>
+            <div class="door"></div>
+          </div>
+          <div class="ground"></div>
+        </div>
+
+        <p class="visual-footer">
+          <span></span> Your Campus, Organised and Connected
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- DASHBOARD -->
+  <main id="dashboard" class="dashboard hidden">
+    <header class="dashboard-header">
+      <a class="brand" href="#">
+        <span class="brand-logo">C</span>
+        <span><strong>Campus<span>Flow</span></strong>
+          <small>SMART CAMPUS MANAGEMENT</small></span>
+      </a>
+      <button id="logoutButton" class="logout-button" type="button">Log out ↗</button>
+    </header>
+
+    <section class="dashboard-intro">
+      <p class="eyebrow">YOUR CAMPUS WORKSPACE</p>
+      <h1>Welcome, <span id="dashboardName">User</span>!</h1>
+      <p id="dashboardRole">Your campus workspace is ready.</p>
+    </section>
+
+    <section class="module-grid">
+      <a href="http://localhost:3001" target="_blank" class="module-card-link">
+        <article class="module-card">
+          <div class="module-card-top">
+            <span class="module-icon teal-module">◫</span>
+            <span class="badge-live">LIVE</span>
+          </div>
+          <h2>University Timetabling</h2>
+          <p>Auto-generate and manage timetables for courses, instructors, rooms and sections.</p>
+          <div class="module-footer">Open module <span>→</span></div>
+        </article>
+      </a>
+
+      <a href="http://localhost:5173?tab=faculty" target="_blank" class="module-card-link">
+        <article class="module-card">
+          <div class="module-card-top">
+            <span class="module-icon">▦</span>
+            <span class="badge-live">LIVE</span>
+          </div>
+          <h2>Faculty Information</h2>
+          <p>Check faculty lecture schedules, assigned classes, rooms and availability.</p>
+          <div class="module-footer">Open module <span>→</span></div>
+        </article>
+      </a>
+
+      <a href="http://localhost:5173?tab=bus" target="_blank" class="module-card-link">
+        <article class="module-card">
+          <div class="module-card-top">
+            <span class="module-icon pink-module">⌁</span>
+            <span class="badge-live">LIVE</span>
+          </div>
+          <h2>Bus Scheduler</h2>
+          <p>Check bus routes, departure times, stops and campus transportation schedules.</p>
+          <div class="module-footer">Open module <span>→</span></div>
+        </article>
+      </a>
+    </section>
+
+    <p class="dashboard-note">
+      All three modules are running. Click a card to open it in a new tab.
+    </p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

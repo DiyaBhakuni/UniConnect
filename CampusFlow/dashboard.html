@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFlow | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+  <main id="dashboard" class="dashboard">
+    <header class="dashboard-header">
+      <a class="brand" href="dashboard.html">
+        <span class="brand-logo">C</span>
+        <span>
+          <strong>Campus<span>Flow</span></strong>
+          <small>SMART CAMPUS MANAGEMENT</small>
+        </span>
+      </a>
+
+      <button id="logoutButton" class="logout-button" type="button">
+        Log out ↗
+      </button>
+    </header>
+
+    <section class="dashboard-intro">
+      <p class="eyebrow">YOUR CAMPUS WORKSPACE</p>
+      <h1>Welcome, <span id="dashboardName">Student</span>!</h1>
+      <p id="dashboardRole">Your campus workspace is ready.</p>
+    </section>
+
+    <section class="module-grid">
+      <article class="module-card">
+        <div class="module-card-top">
+          <span class="module-icon">▦</span>
+          <span class="coming-soon">NEXT PHASE</span>
+        </div>
+
+        <h2>Faculty Management</h2>
+        <p>
+          Check faculty lecture schedules, assigned classes,
+          rooms and availability.
+        </p>
+
+        <div class="module-footer">
+          Planned for the next phase <span>→</span>
+        </div>
+      </article>
+
+      <article class="module-card">
+        <div class="module-card-top">
+          <span class="module-icon pink-module">⌁</span>
+          <span class="coming-soon">NEXT PHASE</span>
+        </div>
+
+        <h2>Bus Management</h2>
+        <p>
+          Check bus routes, departure times, stops and campus
+          transportation schedules.
+        </p>
+
+        <div class="module-footer">
+          Planned for the next phase <span>→</span>
+        </div>
+      </article>
+    </section>
+
+    <p class="dashboard-note">
+      These two modules are previews for the next project phase.
+    </p>
+  </main>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
